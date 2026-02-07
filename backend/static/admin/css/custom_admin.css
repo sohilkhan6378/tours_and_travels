@@ -1,0 +1,13 @@
+:root {
+  --primary: #ffb14a;
+  --secondary: #138808;
+  --accent: #0a2d7a;
+}
+#header { background: var(--primary) !important; }
+#branding h1, #branding h1 a:link, #branding h1 a:visited { color: #fff !important; }
+.module h2, .module caption, .inline-group h2 { background: var(--accent) !important; }
+div.breadcrumbs { background: #fff !important; color: var(--accent) !important; }
+.button, input[type=submit], input[type=button], .submit-row input, a.button {
+  background: var(--secondary) !important;
+}
+body { background: #fff !important; }
